@@ -1,0 +1,18 @@
+.header-father{
+    box-shadow: 3px 3px 3px 3px rgb(195, 194, 194);
+    background-color: white;
+    border-bottom: #DEDBDB;
+}
+.header-ul1{
+    display: flex;
+    justify-content: space-between;
+    padding: 45px 0;
+}
+.header-li1{
+    display: flex;
+    justify-content: start;
+    align-items: center;
+}
+.header-p1{
+    font-size: 36px;
+}
